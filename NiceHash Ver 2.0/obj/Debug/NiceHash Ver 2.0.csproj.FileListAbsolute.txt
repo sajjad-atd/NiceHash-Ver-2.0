@@ -1,0 +1,35 @@
+c:\users\sajja\documents\visual studio 2015\Projects\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\NiceHash Ver 2.0.exe.config
+c:\users\sajja\documents\visual studio 2015\Projects\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.csprojResolveAssemblyReference.cache
+c:\users\sajja\documents\visual studio 2015\Projects\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash_Ver_2._0.Form1.resources
+c:\users\sajja\documents\visual studio 2015\Projects\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash_Ver_2._0.Properties.Resources.resources
+c:\users\sajja\documents\visual studio 2015\Projects\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.csproj.GenerateResource.Cache
+c:\users\sajja\documents\visual studio 2015\Projects\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\NiceHash Ver 2.0.exe
+c:\users\sajja\documents\visual studio 2015\Projects\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\NiceHash Ver 2.0.pdb
+c:\users\sajja\documents\visual studio 2015\Projects\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.exe
+c:\users\sajja\documents\visual studio 2015\Projects\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.pdb
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\NiceHash Ver 2.0.exe.config
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.exe
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.pdb
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\NiceHash Ver 2.0.exe
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\NiceHash Ver 2.0.pdb
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash_Ver_2._0.Properties.Resources.resources
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.csproj.GenerateResource.Cache
+D:\Dropbox (Sajjad Bahadar)\Synch Folder\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\NiceHash Ver 2.0.exe.config
+D:\Dropbox (Sajjad Bahadar)\Synch Folder\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.exe
+D:\Dropbox (Sajjad Bahadar)\Synch Folder\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.pdb
+D:\Dropbox (Sajjad Bahadar)\Synch Folder\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\NiceHash Ver 2.0.exe
+D:\Dropbox (Sajjad Bahadar)\Synch Folder\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\NiceHash Ver 2.0.pdb
+D:\Dropbox (Sajjad Bahadar)\Synch Folder\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.csprojResolveAssemblyReference.cache
+D:\Dropbox (Sajjad Bahadar)\Synch Folder\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash_Ver_2._0.Form1.resources
+D:\Dropbox (Sajjad Bahadar)\Synch Folder\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash_Ver_2._0.Properties.Resources.resources
+D:\Dropbox (Sajjad Bahadar)\Synch Folder\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.csproj.GenerateResource.Cache
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.csproj.AssemblyReference.cache
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.csproj.CoreCompileInputs.cache
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\Newtonsoft.Json.dll
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\RestSharp.dll
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\RestSharp.Serializers.Newtonsoft.Json.dll
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\Newtonsoft.Json.pdb
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\Newtonsoft.Json.xml
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\bin\Debug\RestSharp.xml
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash Ver 2.0.csproj.CopyComplete
+D:\Software Development\NiceHash Ver 2.0\NiceHash Ver 2.0\obj\Debug\NiceHash_Ver_2._0.Form1.resources
